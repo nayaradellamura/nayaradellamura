@@ -8,7 +8,7 @@ Eu desenho, construo e cuido de sistemas para pequenos negócios.
 
 ## Sistemas
 
-<a href="https://cartas.nddev.com.br"><img src="https://raw.githubusercontent.com/nayaradellamura/nayaradellamura/main/assets/nd-cartas.png" alt="ND Cartas: no ar" width="24.2%"></a> <a href="https://compras.nddev.com.br"><img src="https://raw.githubusercontent.com/nayaradellamura/nayaradellamura/main/assets/nd-compras.png" alt="ND Compras: no ar" width="24.2%"></a> <a href="https://nddev.com.br/demo/psico/"><img src="https://raw.githubusercontent.com/nayaradellamura/nayaradellamura/main/assets/nd-psico.png" alt="ND Psico: em construção" width="24.2%"></a> <a href="https://nddev.com.br/demo/oficina/"><img src="https://raw.githubusercontent.com/nayaradellamura/nayaradellamura/main/assets/nd-oficina.png" alt="ND Oficina: em construção" width="24.2%"></a>
+<a href="https://cartas.nddev.com.br"><img src="https://raw.githubusercontent.com/nayaradellamura/nayaradellamura/main/assets/nd-cartas.png" alt="ND Cartas: no ar" width="48.5%"></a> <a href="https://compras.nddev.com.br"><img src="https://raw.githubusercontent.com/nayaradellamura/nayaradellamura/main/assets/nd-compras.png" alt="ND Compras: no ar" width="48.5%"></a> <a href="https://nddev.com.br/demo/psico/"><img src="https://raw.githubusercontent.com/nayaradellamura/nayaradellamura/main/assets/nd-psico.png" alt="ND Psico: em construção" width="48.5%"></a> <a href="https://nddev.com.br/demo/oficina/"><img src="https://raw.githubusercontent.com/nayaradellamura/nayaradellamura/main/assets/nd-oficina.png" alt="ND Oficina: em construção" width="48.5%"></a>
 
 Em breve: Loja · Imóveis · Estoque · Agenda · Serviços · Cardápio · Financeiro
 
